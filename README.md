@@ -5,6 +5,9 @@ Agile Process Lab - Software Engineering Practicals
 
 ## Team Members
 1. Dnyaneshwari Dorage
+2. Anushka Bodare
+3. Tanishka Dorage
+4. Chaitrali Kambale
 
 ## Project Description
 This repository is created as part of the Software Engineering Agile Process Lab.
